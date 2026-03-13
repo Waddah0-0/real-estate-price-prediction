@@ -56,4 +56,4 @@ Place `propertyfinder_egypt.csv` in the same directory, or use `/kaggle/input/pr
 ## License
 
 Data sourced from propertyfinder.eg for educational and research purposes.
-CC BY-NC-SA 4.0 (Attribution-NonCommercial-ShareAlike)
+Apache License 2.0
